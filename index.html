@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 급식 검색</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Open Graph 메타 태그 -->
+    <meta property="og:title" content="🍱 오늘의 급식 검색">
+    <meta property="og:description" content="전국 모든 학교의 오늘 급식 메뉴를 검색하세요!">
+    <meta property="og:image" content="og-image.png">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="🍱 오늘의 급식 검색">
+    <meta name="twitter:description" content="전국 모든 학교의 오늘 급식 메뉴를 검색하세요!">
+    <meta name="twitter:image" content="og-image.png">
+    
+    <meta name="description" content="전국 모든 학교의 오늘 급식 메뉴를 검색하세요!">
+</head>
+<body>
+    <div class="background-pattern"></div>
+    <div class="container">
+        <header>
+            <div class="date-badge" id="dateBadge"></div>
+            <h1>🍱 오늘의 급식</h1>
+            <p class="subtitle">맛있는 점심 시간!</p>
+        </header>
+
+        <div class="school-selector">
+            <div class="search-box">
+                <input type="text" id="schoolSearch" placeholder="학교 이름을 검색하세요..." autocomplete="off">
+                <button id="searchBtn" class="search-btn">🔍</button>
+            </div>
+            <div class="search-results" id="searchResults"></div>
+            <div class="selected-school" id="selectedSchool"></div>
+        </div>
+
+        <main class="meal-container">
+            <div class="meal-card" id="mealCard">
+                <div class="meal-type">
+                    <span class="meal-icon">🌞</span>
+                    <span class="meal-label">중식</span>
+                </div>
+                <div class="meal-content" id="mealContent">
+                    <div class="loading" id="loading">
+                        <div class="rice-bowl">
+                            <div class="bowl"></div>
+                            <div class="steam steam1"></div>
+                            <div class="steam steam2"></div>
+                            <div class="steam steam3"></div>
+                        </div>
+                        <p>학교를 선택해주세요</p>
+                    </div>
+                    <ul class="menu-list" id="menuList"></ul>
+                </div>
+                <div class="calorie-info" id="calorieInfo"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>데이터 출처: 나이스 교육정보 개방 포털</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
