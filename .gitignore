@@ -2,3 +2,14 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+
+# Python 임시 스크립트
+create_og_image.py
+download_flaticon_image.py
+process_og_image.py
+use_custom_icon.py
+requirements.txt
+
+# 백업 및 원본 이미지
+og-image-backup.png
+unnamed.jpg
